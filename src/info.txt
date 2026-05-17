@@ -1,0 +1,2 @@
+
+JSX => ham JS kod ham HTML kod yozsa bo'ladi

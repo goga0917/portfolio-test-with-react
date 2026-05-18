@@ -7,18 +7,17 @@ const stats = [
 
 const Statistic = () => {
   return (
-    <div id="statistic" className="max-w-[1170px] mx-auto -mt-16 relative z-10 px-4 xl:px-0">
-      <div className="bg-white rounded-[30px] px-6 md:px-16 py-10 shadow-sm">
+    <div id="statistic" className="max-w-[1170px] mx-auto -mt-16 relative z-10 px-4 xl:px-0 ">
+      <div className="bg-white rounded-[30px] px-6 md:px-16 py-10 shadow-lg">
         <p className="text-center text-[#2196a6] text-lg font-semibold tracking-widest mb-8">STATISTIC</p>
 
-        <div className="flex items-center justify-between">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-center ">
           {stats.map((stat, index) => (
             <>
               <div key={stat.label} className="text-center flex-1 ">
                 <h2 className="text-[#2196a6] text-4xl font-bold">{stat.value}</h2>
                 <p className="text-gray-400 text-sm mt-1">{stat.label}</p>
               </div>
-              {index < stats.length - 1 && <div className="w-px h-12 bg-gray-200" />}
             </>
           ))}
         </div>

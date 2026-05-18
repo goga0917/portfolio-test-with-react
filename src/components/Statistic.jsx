@@ -7,7 +7,7 @@ const stats = [
 
 const Statistic = () => {
   return (
-    <div className="max-w-[1170px] mx-auto -mt-16 relative z-10 px-4 xl:px-0">
+    <div id="statistic" className="max-w-[1170px] mx-auto -mt-16 relative z-10 px-4 xl:px-0">
       <div className="bg-white rounded-[30px] px-6 md:px-16 py-10 shadow-sm">
         <p className="text-center text-[#2196a6] text-lg font-semibold tracking-widest mb-8">STATISTIC</p>
 

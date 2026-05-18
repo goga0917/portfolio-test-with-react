@@ -2,7 +2,7 @@ import mainImg from "../assets/businessman-black-suit-makes-thumb-up-sign-remove
 
 const Hero = () => {
   return (
-  <div className="max-w-[1170px] mx-auto flex flex-col-reverse md:flex-row items-center justify-between py-10 px-4 xl:px-0 gap-8">
+  <div id="home" className="max-w-[1170px] mx-auto flex flex-col-reverse md:flex-row items-center justify-between py-10 px-4 xl:px-0 gap-8">
 
       <div className="max-w-[540px] flex flex-col gap-6">
         <span className="w-[195px] text-center px-6 py-4 text-white bg-[#145E76] rounded-[25px]">

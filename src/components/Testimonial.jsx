@@ -2,7 +2,7 @@ import MusaImg from "../assets/businessman-black-suit-makes-thumb-up-sign-remove
 
 const Testimonial = () => {
   return (
-    <section className="bg-[#094556] py-20">
+    <section id="testimonial" className="bg-[#094556] py-20">
      <div className="max-w-[1170px] mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-16 px-4 xl:px-0">
 
         <div className="relative w-[380px] flex-shrink-0">

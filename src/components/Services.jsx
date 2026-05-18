@@ -4,7 +4,7 @@ import img1 from "../assets/Group 24.png";
 
 function Services() {
     return (
-        <div className="max-w-[1170px] mx-auto px-4 py-16">
+        <div id="service" className="max-w-[1170px] mx-auto px-4 py-16">
             <h2 className="text-1xl text-[#265A6A] font-sm text-6 text-center mb-8 underline">Services</h2>
             <p className="text-center text-[#265A6A] text-[45px] mb-12">Building Digital Product <br /> With Better Experience</p>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
